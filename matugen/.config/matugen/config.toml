@@ -4,4 +4,4 @@ command = "awww img --transition-type center {{ image }}"
 
 [templates.quickshell]
 input_path = "~/.config/matugen/templates/Colors.qml"
-output_path = "~/Projects/miseShell-new/Colors.qml"
+output_path = "~/.config/quickshell/Colors.qml"

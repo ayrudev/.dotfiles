@@ -11,4 +11,5 @@ Singleton {
   // Not "onSurface": QML reads on + capital letter as a signal handler.
   readonly property color surfaceText: "{{colors.on_surface.default.hex}}"
   readonly property color primary: "{{colors.primary.default.hex}}"
+  readonly property color error: "{{colors.error.default.hex}}"
 }

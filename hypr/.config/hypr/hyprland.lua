@@ -8,14 +8,20 @@ require("modules/monitors")
 require("modules/windowRules")
 require("modules/workspaceRules")
 
+-- Written by matugen. Without it, use these colors.
+local found, colors = pcall(require, "modules/colors")
+if not found then
+  colors = { active_border = "rgba(c4b5fdff)", inactive_border = "rgba(363641ff)" }
+end
+
 hl.config({
   general = {
     border_size = 2,
     gaps_in = 4,
     gaps_out = 10,
     col = {
-      active_border = "rgba(c4b5fdff)",
-      inactive_border = "rgba(363641ff)",
+      active_border = colors.active_border,
+      inactive_border = colors.inactive_border,
     },
 
     resize_on_border = false,

@@ -31,7 +31,7 @@ hl.window_rule({
 
 hl.window_rule({
   match = {
-    class = "nemo",
+    class = "dev.noctalia.luciole",
   },
   float = true,
   center = true,

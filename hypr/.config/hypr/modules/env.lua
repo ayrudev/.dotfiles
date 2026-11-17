@@ -3,6 +3,7 @@ hl.env("XDG_SESSION_TYPE", "wayland")
 hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 
 hl.env("GDK_BACKEND", "wayland,x11,*")
+hl.env("GDK_USE_PORTAL", "1")
 hl.env("GDK_SCALE", "2")
 
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")

@@ -7,7 +7,7 @@ local bluetoothSelector = "kitty -o confirm_os_window_close=0 --class bluetui bl
 local wifiSelector = "kitty -o confirm_os_window_close=0 --class impala impala"
 local sleepInhibitor = "~/.local/bin/toggle-inhibitor"
 local discord = "vesktop"
-local fileManager = "nemo"
+local fileManager = "luciole"
 local lockscreen = "hyprlock"
 local screenshot = "slurp | grim -g - - | wl-copy --type image/png"
 

@@ -10,10 +10,10 @@ keymap.set("n", "N", "Nzzzv", { desc = "Previous search result and center" })
 
 keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>", { desc = "Clear search highlights" })
 
-keymap.set("n", "[b", "<cmd>bprevious<CR>", { desc = "Previous buffer" })
-keymap.set("n", "]b", "<cmd>bnext<CR>", { desc = "Next buffer" })
+-- Switch to the previous buffer first, so deleting one doesn't close its window
+keymap.set("n", "<leader>bd", "<cmd>bprevious | bdelete #<CR>", { desc = "Delete buffer" })
 
-vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, { desc = "Show line diagnostics" })
+keymap.set("n", "<leader>d", vim.diagnostic.open_float, { desc = "Show line diagnostics" })
 
 -- Window navigation
 keymap.set("n", "<C-h>", "<C-w>h", { desc = "Go to left window" })

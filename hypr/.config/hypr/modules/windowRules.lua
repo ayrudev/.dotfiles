@@ -21,16 +21,6 @@ hl.window_rule({
 
 hl.window_rule({
   match = {
-    class = "^(impala|bluetui)$",
-  },
-  float = true,
-  center = true,
-  min_size = { 896, 504 },
-  size = { 896, 504 },
-})
-
-hl.window_rule({
-  match = {
     class = "dev.noctalia.luciole",
   },
   float = true,

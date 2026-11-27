@@ -3,8 +3,10 @@ local mainMod = "SUPER"
 local appLauncher = "pkill rofi || rofi -show drun"
 local terminal = "kitty"
 local browser = "zen-browser"
-local bluetoothSelector = "kitty -o confirm_os_window_close=0 --class bluetui bluetui"
-local wifiSelector = "kitty -o confirm_os_window_close=0 --class impala impala"
+local bluetoothSelector = "quickshell ipc call quickSettings bluetooth"
+local wifiSelector = "quickshell ipc call quickSettings wifi"
+local notificationCenter = "quickshell ipc call notifications toggle"
+local wallpaperSelector = "quickshell ipc call wallpapers toggle"
 local sleepInhibitor = "~/.local/bin/toggle-inhibitor"
 local discord = "vesktop"
 local fileManager = "luciole"
@@ -25,6 +27,8 @@ hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(lockscreen))
 hl.bind(mainMod .. " + F12", hl.dsp.exec_cmd(sleepInhibitor))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(bluetoothSelector))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(wifiSelector))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(wallpaperSelector))
+hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd(notificationCenter))
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd(screenshot))
 
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())

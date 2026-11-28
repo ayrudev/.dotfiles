@@ -1,6 +1,6 @@
 local mainMod = "SUPER"
 
-local appLauncher = "pkill rofi || rofi -show drun"
+local appLauncher = "quickshell ipc call launcher toggle"
 local terminal = "kitty"
 local browser = "zen-browser"
 local bluetoothSelector = "quickshell ipc call quickSettings bluetooth"

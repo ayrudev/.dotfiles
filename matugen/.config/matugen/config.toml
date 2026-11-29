@@ -5,9 +5,10 @@ command = "awww img --transition-type random {{ image }}"
 [templates.quickshell]
 input_path = "~/.config/matugen/templates/colors.json"
 output_path = "~/.config/quickshell/colors.json"
-# Colors the Papirus folders. Always the dark version of the color, which is brighter and
-# looks good on light backgrounds too.
-post_hook = "~/.local/bin/papirus-color '{{colors.primary.dark.hex}}' '{{colors.on_primary.dark.hex}}'"
+# Colors the Papirus folders, then makes all the other apps dark or light. In this order,
+# because apps load the icons again when the mode changes. The folders always get the dark
+# version of the color, which is brighter and looks good on light backgrounds too.
+post_hook = "~/.local/bin/papirus-color '{{colors.primary.dark.hex}}' '{{colors.on_primary.dark.hex}}'; ~/.local/bin/theme-mode {{mode}}"
 
 [templates.hyprland]
 input_path = "~/.config/matugen/templates/hyprland.lua"

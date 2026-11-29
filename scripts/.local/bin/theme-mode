@@ -1,0 +1,16 @@
+#!/bin/sh
+# Tells the apps to be dark or light: theme-mode dark, or theme-mode light. Matugen runs
+# it for every new wallpaper.
+set -eu
+
+case "$1" in
+  dark) gtk=Adwaita-dark icons=Papirus-Dark ;;
+  light) gtk=Adwaita icons=Papirus-Light ;;
+  *) echo "Usage: theme-mode dark|light" >&2; exit 1 ;;
+esac
+
+# Browsers, Electron apps and newer GTK apps follow this one.
+gsettings set org.gnome.desktop.interface color-scheme "prefer-$1"
+# Older GTK apps, like Nemo, need the theme itself.
+gsettings set org.gnome.desktop.interface gtk-theme "$gtk"
+gsettings set org.gnome.desktop.interface icon-theme "$icons"

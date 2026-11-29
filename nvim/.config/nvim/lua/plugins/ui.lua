@@ -1,8 +1,9 @@
-vim.cmd.colorscheme("tokyonight-moon")
+-- Moon on a dark terminal, Day on a light one. Also switches while Neovim is open.
+vim.cmd.colorscheme("tokyonight")
 
 require("lualine").setup({
   options = {
-    theme = "tokyonight",
+    theme = "auto", -- follows the colorscheme, also when it turns light
     section_separators = { left = "", right = "" },
     component_separators = { left = "", right = "" },
   },

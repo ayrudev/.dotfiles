@@ -16,8 +16,8 @@ folder, symbol = sys.argv[1:]
 back = "#" + "".join(f"{int(int(folder[i:i + 2], 16) * 0.78):02x}" for i in (1, 3, 5))
 colors = {"#5294e2": folder, "#4877b1": back, "#1d344f": symbol}
 
-done = {}  # some sizes are links to another size
-for places in sorted(ICONS.glob("Papirus-Dark/*/places")):
+done = {}  # some sizes are links to another size, or to the other theme
+for places in sorted([*ICONS.glob("Papirus-Dark/*/places"), *ICONS.glob("Papirus-Light/*/places")]):
     target = COPY / places.relative_to(ICONS)
     real = places.resolve()
     target.parent.mkdir(parents=True, exist_ok=True)

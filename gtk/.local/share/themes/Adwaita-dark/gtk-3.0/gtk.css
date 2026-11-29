@@ -1,0 +1,2 @@
+/* GTK 3 has a dark Adwaita built in, but no theme with this name that uses it. */
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");

@@ -5,6 +5,9 @@ command = "awww img --transition-type random {{ image }}"
 [templates.quickshell]
 input_path = "~/.config/matugen/templates/colors.json"
 output_path = "~/.config/quickshell/colors.json"
+# Colors the Papirus folders. Always the dark version of the color, which is brighter and
+# looks good on light backgrounds too.
+post_hook = "~/.local/bin/papirus-color '{{colors.primary.dark.hex}}' '{{colors.on_primary.dark.hex}}'"
 
 [templates.hyprland]
 input_path = "~/.config/matugen/templates/hyprland.lua"

@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+# Gives the Papirus folders another color: papirus-color <folder> <symbol>, like
+# papirus-color "#82aaff" "#1e2030". Matugen runs it for every new wallpaper.
+#
+# Files in ~/.local/share/icons go before the ones of the same theme in /usr/share/icons.
+# So this only writes a copy of the folders there, and Papirus itself stays as it is.
+import os
+import sys
+from pathlib import Path
+
+ICONS = Path("/usr/share/icons")
+COPY = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share") / "icons"
+
+folder, symbol = sys.argv[1:]
+# The back of the folder is a bit darker than the front, like in the original.
+back = "#" + "".join(f"{int(int(folder[i:i + 2], 16) * 0.78):02x}" for i in (1, 3, 5))
+colors = {"#5294e2": folder, "#4877b1": back, "#1d344f": symbol}
+
+done = {}  # some sizes are links to another size
+for places in sorted(ICONS.glob("Papirus-Dark/*/places")):
+    target = COPY / places.relative_to(ICONS)
+    real = places.resolve()
+    target.parent.mkdir(parents=True, exist_ok=True)
+
+    if real in done:
+        if not target.is_symlink():
+            target.symlink_to(done[real])
+        continue
+
+    done[real] = target
+    target.mkdir(exist_ok=True)
+
+    for icon in real.glob("*.svg"):
+        # "folder.svg" is a link to "folder-blue.svg". Leave out everything that isn't blue.
+        if "blue" not in icon.resolve().stem.split("-"):
+            continue
+
+        svg = icon.read_text()
+        for old, new in colors.items():
+            svg = svg.replace(old, new)
+        (target / icon.name).write_text(svg)

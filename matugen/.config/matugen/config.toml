@@ -9,3 +9,7 @@ output_path = "~/.config/quickshell/colors.json"
 [templates.hyprland]
 input_path = "~/.config/matugen/templates/hyprland.lua"
 output_path = "~/.config/hypr/modules/colors.lua"
+
+[templates.luciole]
+input_path = "~/.config/matugen/templates/luciole.toml"
+output_path = "~/.config/luciole/colors.toml"

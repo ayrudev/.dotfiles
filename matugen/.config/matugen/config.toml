@@ -17,3 +17,8 @@ output_path = "~/.config/hypr/modules/colors.lua"
 [templates.luciole]
 input_path = "~/.config/matugen/templates/luciole.toml"
 output_path = "~/.config/luciole/colors.toml"
+
+[templates.kitty]
+input_path = "~/.config/matugen/templates/kitty.conf"
+output_path = "~/.config/kitty/colors.conf"
+post_hook = "pkill -USR1 -x kitty || true" # makes the open ones reload

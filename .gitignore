@@ -4,3 +4,6 @@ tmux/.config/tmux/plugins/
 # antidote itself + its compiled bundle self-heal via the `if` check in 02-plugins.zsh
 zsh/.config/zsh/antidote/
 zsh/.config/zsh/plugins.zsh
+
+# generated zsh completion cache
+zsh/.config/zsh/.zcompdump

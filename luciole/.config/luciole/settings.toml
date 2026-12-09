@@ -1,0 +1,30 @@
+schema_version = 1
+
+[browser]
+always_show_status_bar = true
+chooser_hidden_last = true
+chooser_show_hidden = true
+chooser_view_mode = "grid"
+hidden_last = true
+remember_recent = false
+show_close_buttons = false
+show_hidden = true
+show_preview = false
+show_recent = false
+thumbnail_max_file_mib = 1024
+thumbnail_policy = "all"
+toolbar_order = [
+    "sidebar",
+    "back",
+    "forward",
+    "parent",
+    "location",
+    "search",
+    "new_folder",
+    "empty_trash",
+    "sort",
+    "view",
+    "operations",
+    "menu"
+]
+view_mode = "grid"

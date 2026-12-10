@@ -1,7 +1,7 @@
 export LANG="en_US.UTF-8"
 export COLORTERM=truecolor
 
-export CLAUDE_CONFIG_DIR="$HOME/.config/claude"
+export CLAUDE_CODE_TMUX_TRUECOLOR=1
 
 export SUDO_EDITOR=nvim
 export VISUAL=nvim

@@ -1,3 +1,15 @@
+-- No background of its own, so the terminal's shows through
+require("tokyonight").setup({
+  transparent = true,
+  styles = { sidebars = "transparent", floats = "transparent" },
+  on_colors = function(colors)
+    colors.bg_statusline = colors.none
+  end,
+  on_highlights = function(highlights)
+    highlights.MiniTablineFill = {} -- the empty part of the tab line
+  end,
+})
+
 -- Moon on a dark terminal, Day on a light one. Also switches while Neovim is open.
 vim.cmd.colorscheme("tokyonight")
 

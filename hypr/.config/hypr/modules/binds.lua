@@ -9,6 +9,7 @@ local notificationCenter = "quickshell ipc call notifications toggle"
 local powerMenu = "quickshell ipc call power toggle"
 local clipboardManager = "quickshell ipc call clipboard toggle"
 local wallpaperSelector = "quickshell ipc call wallpapers toggle"
+local workspaceOverview = "quickshell ipc call workspaces toggle"
 local sleepInhibitor = "~/.local/bin/toggle-inhibitor"
 local discord = "vesktop"
 local fileManager = "luciole"
@@ -30,6 +31,7 @@ hl.bind(mainMod .. " + F12", hl.dsp.exec_cmd(sleepInhibitor))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(bluetoothSelector))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(wifiSelector))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(wallpaperSelector))
+hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(workspaceOverview))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(clipboardManager))
 hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd(notificationCenter))
 hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd(powerMenu))

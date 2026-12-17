@@ -1,0 +1,12 @@
+#!/bin/sh
+# Locks the screen with miseShell, or with hyprlock if that doesn't work.
+
+quickshell ipc call lock lock
+
+# The call can also fail without an error, so look whether it's really locked.
+for _ in 1 2 3 4 5 6; do
+  sleep 0.5
+  [ "$(quickshell ipc call lock isLocked)" = true ] && exit
+done
+
+pidof hyprlock || exec hyprlock

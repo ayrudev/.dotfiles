@@ -12,7 +12,7 @@ local wallpaperSelector = "quickshell ipc call wallpapers toggle"
 local sleepInhibitor = "~/.local/bin/toggle-inhibitor"
 local discord = "vesktop"
 local fileManager = "luciole"
-local lockscreen = "hyprlock"
+local lockscreen = "~/.local/bin/lock-screen"
 local screenshot = "slurp | grim -g - - | wl-copy --type image/png"
 
 hl.bind(

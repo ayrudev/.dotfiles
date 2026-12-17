@@ -1,0 +1,16 @@
+#!/bin/sh
+# Gets you back to the desktop when the lock screen crashed or doesn't unlock.
+# Press Ctrl+Alt+F3, log in, and run: fix-lock
+
+# Hyprland only lets go of a lock when the program that locked is gone.
+killall -q quickshell hyprlock
+sleep 1
+killall -q -9 quickshell hyprlock
+
+# This terminal isn't part of the desktop, so say which Hyprland: 0 is the first.
+hyprctl --instance 0 eval 'hl.clear_crashed_lockscreen()' || exit 1
+hyprctl --instance 0 dispatch 'hl.dsp.exec_cmd("quickshell")'
+
+echo "Unlocked. Going back to the desktop. Log out here later, with Ctrl+Alt+F3 and exit."
+sleep 2
+loginctl activate "$(cat "/proc/$(pgrep -o -x Hyprland)/sessionid")"

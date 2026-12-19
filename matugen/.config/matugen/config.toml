@@ -1,6 +1,6 @@
 [config.wallpaper]
 set = true
-command = "awww img --transition-type random {{ image }}"
+command = "awww img --transition-type random --transition-fps 60 --transition-duration 1 {{ image }}"
 
 [templates.quickshell]
 input_path = "~/.config/matugen/templates/colors.json"
@@ -8,7 +8,8 @@ output_path = "~/.config/quickshell/colors.json"
 # Colors the Papirus folders, then makes all the other apps dark or light. In this order,
 # because apps load the icons again when the mode changes. The folders always get the dark
 # version of the color, which is brighter and looks good on light backgrounds too.
-post_hook = "~/.local/bin/papirus-color '{{colors.primary.dark.hex}}' '{{colors.on_primary.dark.hex}}'; ~/.local/bin/theme-mode {{mode}}"
+# In the background, or the wallpaper waits for it. flock makes two quick changes take turns.
+post_hook = "(flock 9; ~/.local/bin/papirus-color '{{colors.primary.dark.hex}}' '{{colors.on_primary.dark.hex}}'; ~/.local/bin/theme-mode {{mode}}) 9> $XDG_RUNTIME_DIR/papirus-color.lock > /dev/null 2>&1 &"
 
 [templates.hyprland]
 input_path = "~/.config/matugen/templates/hyprland.lua"

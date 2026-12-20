@@ -1,7 +1,4 @@
 hl.on("hyprland.start", function()
-  -- Authentication
-  hl.exec_cmd("systemctl --user start hyprpolkitagent.service")
-
   -- Desktop shell
   hl.exec_cmd("quickshell")
 

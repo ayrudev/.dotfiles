@@ -21,7 +21,7 @@ hl.window_rule({
 
 hl.window_rule({
   match = {
-    class = "dev.noctalia.luciole",
+    class = "dev.noctalia.luciole(-chooser)?", -- the chooser is the file picker
   },
   float = true,
   center = true,

@@ -8,6 +8,7 @@ local wifiSelector = "quickshell ipc call quickSettings wifi"
 local notificationCenter = "quickshell ipc call notifications toggle"
 local powerMenu = "quickshell ipc call power toggle"
 local clipboardManager = "quickshell ipc call clipboard toggle"
+local emojiChooser = "quickshell ipc call emojis toggle"
 local wallpaperSelector = "quickshell ipc call wallpapers toggle"
 local workspaceOverview = "quickshell ipc call workspaces toggle"
 local sleepInhibitor = "~/.local/bin/toggle-inhibitor"
@@ -33,6 +34,7 @@ hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(wifiSelector))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(wallpaperSelector))
 hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(workspaceOverview))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd(clipboardManager))
+hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd(emojiChooser))
 hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd(notificationCenter))
 hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd(powerMenu))
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd(screenshot))

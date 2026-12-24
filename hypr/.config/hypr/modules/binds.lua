@@ -17,6 +17,7 @@ local discord = "vesktop"
 local fileManager = "luciole"
 local lockscreen = "~/.local/bin/lock-screen"
 local screenshot = "quickshell ipc call screenshot toggle"
+local screenRecording = "quickshell ipc call screenshot record"
 
 hl.bind(
   mainMod .. " + SHIFT + ESCAPE",
@@ -40,6 +41,7 @@ hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(nightLight))
 hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd(notificationCenter))
 hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd(powerMenu))
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd(screenshot))
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd(screenRecording))
 
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.window.kill())

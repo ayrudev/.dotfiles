@@ -1,0 +1,14 @@
+bibata-cursor-theme-bin
+claude-code
+envycontrol
+koreader-bin
+lib32-nvidia-580xx-utils
+libfprint-vfs7552
+marmota-daily
+nvidia-580xx-dkms
+oh-my-posh-bin
+paru-bin
+quickshell-git
+spotify
+vesktop-bin
+zen-browser-bin

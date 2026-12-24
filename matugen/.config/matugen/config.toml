@@ -27,3 +27,19 @@ post_hook = "pkill -USR1 -x kitty || true" # makes the open ones reload
 [templates.nvim]
 input_path = "~/.config/matugen/templates/nvim.lua"
 output_path = "~/.config/nvim/lua/config/colors.lua"
+
+[templates.qt6ct]
+input_path = "~/.config/matugen/templates/qt.conf"
+output_path = "~/.config/qt6ct/qt6ct.conf"
+
+[templates.qt5ct]
+input_path = "~/.config/matugen/templates/qt.conf"
+output_path = "~/.config/qt5ct/qt5ct.conf"
+
+[templates.qt-colors]
+input_path = "~/.config/matugen/templates/qt-colors.conf"
+output_path = "~/.config/qt6ct/colors.conf"
+# Prism Launcher only loads its icons when it starts, so they get a gray that is easy to see
+# on dark and on light. Open apps only watch the settings, not the colors, so touch those.
+# They change about 3 seconds later.
+post_hook = "~/.local/bin/prism-icons '{{colors.outline.light.hex}}'; touch ~/.config/qt6ct/qt6ct.conf ~/.config/qt5ct/qt5ct.conf"

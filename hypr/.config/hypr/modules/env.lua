@@ -7,8 +7,9 @@ hl.env("GDK_USE_PORTAL", "1")
 hl.env("GDK_SCALE", "2")
 
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
--- Makes Qt apps, like qBittorrent, dark or light together with the GTK ones
-hl.env("QT_QPA_PLATFORMTHEME", "gtk3")
+-- Gives Qt apps, like qBittorrent, the wallpaper's colors. Matugen writes its settings,
+-- and Qt 5 apps understand it as qt5ct
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 
 hl.env("SDL_VIDEODRIVER", "wayland")
 

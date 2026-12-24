@@ -12,3 +12,4 @@ zsh/.config/zsh/.zcompdump
 hypr/.config/hypr/modules/colors.lua
 luciole/.config/luciole/colors.toml
 kitty/.config/kitty/colors.conf
+nvim/.config/nvim/lua/config/colors.lua

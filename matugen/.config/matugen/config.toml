@@ -1,6 +1,6 @@
 [config.wallpaper]
 set = true
-command = "awww img --transition-type random --transition-fps 60 --transition-duration 1 {{ image }}"
+command = "awww img --transition-type center --transition-fps 60 --transition-duration 1 {{ image }}"
 
 [templates.quickshell]
 input_path = "~/.config/matugen/templates/colors.json"

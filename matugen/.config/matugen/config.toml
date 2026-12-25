@@ -28,6 +28,10 @@ post_hook = "pkill -USR1 -x kitty || true" # makes the open ones reload
 input_path = "~/.config/matugen/templates/nvim.lua"
 output_path = "~/.config/nvim/lua/config/colors.lua"
 
+[templates.vesktop]
+input_path = "~/.config/matugen/templates/vesktop.css"
+output_path = "~/.config/vesktop/settings/quickCss.css"
+
 [templates.qt6ct]
 input_path = "~/.config/matugen/templates/qt.conf"
 output_path = "~/.config/qt6ct/qt6ct.conf"

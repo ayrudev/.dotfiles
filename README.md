@@ -69,7 +69,7 @@ Log in to Hyprland and make the first colors, or some apps won't have any:
 matugen image -m dark --prefer saturation ~/Pictures/wallpapers/01.png
 ```
 
-In Prism Launcher, pick "System" as the theme and "Wallpaper" as the icons.
+In Prism Launcher, pick "System" as the theme and "Simple (Colored)" as the icons.
 
 ## Updating the package lists
 

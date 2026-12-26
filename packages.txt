@@ -121,6 +121,7 @@ wl-clip-persist
 wtype
 xdg-desktop-portal-gtk
 xdg-desktop-portal-hyprland
+xdg-terminal-exec
 xdg-user-dirs
 yubikey-manager
 zip

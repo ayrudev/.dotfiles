@@ -10,7 +10,7 @@ of them.
 
 | Folder | What it is |
 | --- | --- |
-| `apps` | Default apps, and Luciole as the file picker |
+| `apps` | Default apps, the terminal apps open in, and Luciole as the file picker |
 | `bat` | Makes bat, and what paru shows, use the terminal's colors |
 | `git`, `gpg` | My name and signing key, change them if you aren't me |
 | `gtk` | A fix for the dark theme of GTK apps |

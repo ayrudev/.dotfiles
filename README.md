@@ -21,14 +21,15 @@ of them.
 | `nvim` | Neovim |
 | `scripts` | Small scripts, they go to `~/.local/bin` |
 | `steam` | Steam settings |
+| `swayimg` | Image viewer |
 | `system` | Copies of files from `/etc`. Stow skips it, see [its readme](system/README.md) |
 | `wallpapers`, `pfp` | Pictures |
 
 ## Colors
 
 Picking a wallpaper in miseShell runs matugen, which colors the shell, Hyprland, Kitty, Neovim,
-Luciole, Vesktop, the Papirus folders and Qt apps, and makes the other apps dark or light. The
-templates are in `matugen/.config/matugen/templates`.
+Luciole, swayimg, Vesktop, the Papirus folders and Qt apps, and makes the other apps dark or
+light. The templates are in `matugen/.config/matugen/templates`.
 
 ## Installing
 

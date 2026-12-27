@@ -4,6 +4,7 @@ schema_version = 1
 always_show_status_bar = true
 chooser_hidden_last = true
 chooser_show_hidden = true
+chooser_show_preview = false
 chooser_view_mode = "grid"
 hidden_last = true
 remember_recent = false

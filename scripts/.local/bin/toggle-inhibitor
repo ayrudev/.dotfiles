@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # Identifier for finding the running inhibitor process
 ID="custom-sleep-inhibitor"

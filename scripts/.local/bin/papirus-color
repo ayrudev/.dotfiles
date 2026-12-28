@@ -8,7 +8,7 @@ import os
 import sys
 from pathlib import Path
 
-ICONS = Path("/usr/share/icons")
+ICONS = Path("/run/current-system/sw/share/icons")
 COPY = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share") / "icons"
 
 folder, symbol = sys.argv[1:]

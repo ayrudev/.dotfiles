@@ -10,7 +10,7 @@ case "$1" in
 esac
 
 # Browsers, Electron apps and newer GTK apps follow this one.
-gsettings set org.gnome.desktop.interface color-scheme "prefer-$1"
+dconf write /org/gnome/desktop/interface/color-scheme "'prefer-$1'"
 # Older GTK apps, like Nemo, need the theme itself.
-gsettings set org.gnome.desktop.interface gtk-theme "$gtk"
-gsettings set org.gnome.desktop.interface icon-theme "$icons"
+dconf write /org/gnome/desktop/interface/gtk-theme "'$gtk'"
+dconf write /org/gnome/desktop/interface/icon-theme "'$icons'"

@@ -2,7 +2,7 @@ local mainMod = "SUPER"
 
 local appLauncher = "quickshell ipc call launcher toggle"
 local terminal = "kitty"
-local browser = "zen-browser"
+local browser = "zen-beta"
 local bluetoothSelector = "quickshell ipc call quickSettings bluetooth"
 local wifiSelector = "quickshell ipc call quickSettings wifi"
 local notificationCenter = "quickshell ipc call notifications toggle"

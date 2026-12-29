@@ -1,7 +1,10 @@
 # dotfiles
 
-My Arch Linux desktop: Hyprland, with colors that come from the wallpaper. The bar, launcher,
-notifications and lock screen are in their own repo, [miseShell](https://github.com/ayrudev/miseShell).
+My NixOS desktop: Hyprland, with colors that come from the wallpaper. It's split in three repos:
+
+- This one has the settings of the apps.
+- [nix-config](https://github.com/ayrudev/nix-config) has the system, and installs everything used here.
+- [miseShell](https://github.com/ayrudev/miseShell) is the bar, launcher, notifications and lock screen.
 
 ## What's here
 
@@ -11,7 +14,7 @@ of them.
 | Folder | What it is |
 | --- | --- |
 | `apps` | Default apps, the terminal apps open in, and Luciole as the file picker |
-| `bat` | Makes bat, and what paru shows, use the terminal's colors |
+| `bat` | Makes bat use the terminal's colors |
 | `git`, `gpg` | My name and signing key, change them if you aren't me |
 | `gtk` | A fix for the dark theme of GTK apps |
 | `hypr` | Hyprland (in Lua), hypridle, hyprlock and hyprsunset |
@@ -22,7 +25,7 @@ of them.
 | `scripts` | Small scripts, they go to `~/.local/bin` |
 | `steam` | Steam settings |
 | `swayimg` | Image viewer |
-| `system` | Copies of files from `/etc`. Stow skips it, see [its readme](system/README.md) |
+| `system` | Old files from `/etc` that aren't in nix-config yet. Stow skips it, see [its readme](system/README.md) |
 | `wallpapers`, `pfp` | Pictures |
 
 ## Colors
@@ -33,22 +36,22 @@ light. The templates are in `matugen/.config/matugen/templates`.
 
 ## Installing
 
-Some packages are only for my laptop, like `nvidia-580xx-dkms` and `libfprint-vfs7552`. Look at
-the lists before installing them. Steam and the `lib32` one need `multilib` turned on in
-`/etc/pacman.conf`.
+nix-config is made for my laptop, a Dell XPS 15 9560. On another computer, use your own
+`hardware-configuration.nix` and look through `modules/system` first: the disks, the graphics cards
+and the fingerprint driver are different. My user name is in it too.
 
 ```sh
-git clone https://github.com/ayrudev/.dotfiles ~/.dotfiles
-cd ~/.dotfiles
-
-sudo pacman -S --needed - < packages.txt
-paru -S --needed - < packages-aur.txt # install paru first
+git clone https://github.com/ayrudev/nix-config ~/.config/nixos
+sudo nixos-rebuild switch --flake "$HOME/.config/nixos#shimo"
 ```
 
 Make these folders before running stow. Without them it links the whole folder, and your GPG
 keys would end up inside this repo.
 
 ```sh
+git clone https://github.com/ayrudev/.dotfiles ~/.dotfiles
+cd ~/.dotfiles
+
 mkdir -p ~/.config ~/.local/share/Steam ~/Pictures
 mkdir -p -m 700 ~/.gnupg
 stow */
@@ -56,28 +59,21 @@ stow */
 
 If stow complains about a file that already exists, move that file away and try again.
 
-Then the shell, and the rest:
+Then the shell, and some settings for GTK apps:
 
 ```sh
 git clone https://github.com/ayrudev/miseShell ~/.config/quickshell
-chsh -s /usr/bin/zsh
 app-settings
 ```
 
 Log in to Hyprland and make the first colors, or some apps won't have any:
 
 ```sh
-matugen image -m dark --prefer saturation ~/Pictures/wallpapers/01.png
+matugen image -m dark --prefer saturation ~/Pictures/wallpapers/001.png
 ```
 
-In Prism Launcher, pick "System" as the theme and "Simple (Colored)" as the icons.
-
-## Updating the package lists
-
-```sh
-pacman -Qqen > packages.txt
-pacman -Qqem > packages-aur.txt
-```
+In Prism Launcher, pick "System" as the theme and "Simple (Colored)" as the icons. In tmux, press
+Ctrl+Space and then Shift+I to install the plugins.
 
 ## To-do
 

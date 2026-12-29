@@ -3,7 +3,7 @@
 # Dark mode and icons aren't here, because theme-mode sets those for every wallpaper.
 set -eu
 
-gsettings set org.gnome.desktop.interface font-name "Noto Sans 11"
+dconf write /org/gnome/desktop/interface/font-name "'Noto Sans 11'"
 # the same cursor as in hypr/modules/env.lua
-gsettings set org.gnome.desktop.interface cursor-theme Bibata-Modern-Ice
-gsettings set org.gnome.desktop.interface cursor-size 24
+dconf write /org/gnome/desktop/interface/cursor-theme "'Bibata-Modern-Ice'"
+dconf write /org/gnome/desktop/interface/cursor-size 24

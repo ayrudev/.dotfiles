@@ -37,7 +37,6 @@ vim.pack.add({
 
   -- Languages
   { src = gh("nvim-treesitter/nvim-treesitter"), version = "main" },
-  gh("mason-org/mason.nvim"),
   gh("neovim/nvim-lspconfig"),
   gh("stevearc/conform.nvim"),
 

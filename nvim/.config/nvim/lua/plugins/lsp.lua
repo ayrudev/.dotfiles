@@ -1,7 +1,4 @@
--- Mason installs tools and puts them on Neovim's PATH. On a new machine run:
--- :MasonInstall jdtls google-java-format pyright ruff lua-language-server stylua
--- clangd, clang-format and the QML tools come from pacman.
-require("mason").setup()
+-- The servers and formatters come from nix-config, see modules/apps/neovim.nix there.
 
 -- nvim-lspconfig supplies the default config for each server.
 -- vim.lsp.config() changes parts of it, vim.lsp.enable() turns the server on.
@@ -14,7 +11,6 @@ vim.lsp.config("lua_ls", {
     },
   },
 })
-vim.lsp.config("qmlls", { cmd = { "/usr/bin/qmlls6" } })
 
 vim.lsp.enable({ "clangd", "jdtls", "pyright", "qmlls", "lua_ls" })
 

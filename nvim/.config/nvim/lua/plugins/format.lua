@@ -9,7 +9,6 @@ require("conform").setup({
   },
   formatters = {
     qmlformat = {
-      command = "/usr/lib/qt6/bin/qmlformat", -- not on PATH
       prepend_args = { "--indent-width", "2" },
     },
     stylua = { prepend_args = { "--indent-type", "Spaces", "--indent-width", "2" } },

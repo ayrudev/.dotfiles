@@ -12,7 +12,7 @@ local emojiChooser = "quickshell ipc call emojis toggle"
 local nightLight = "quickshell ipc call nightLight toggle"
 local wallpaperSelector = "quickshell ipc call wallpapers toggle"
 local workspaceOverview = "quickshell ipc call workspaces toggle"
-local sleepInhibitor = "~/.local/bin/toggle-inhibitor"
+local keepAwake = "quickshell ipc call keepAwake toggle"
 local discord = "vesktop"
 local fileManager = "luciole"
 local lockscreen = "~/.local/bin/lock-screen"
@@ -30,7 +30,7 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(discord))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(lockscreen))
-hl.bind(mainMod .. " + F12", hl.dsp.exec_cmd(sleepInhibitor))
+hl.bind(mainMod .. " + F12", hl.dsp.exec_cmd(keepAwake))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(bluetoothSelector))
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(wifiSelector))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(wallpaperSelector))

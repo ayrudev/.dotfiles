@@ -10,6 +10,7 @@ hidden_last = true
 remember_recent = false
 show_close_buttons = false
 show_hidden = true
+show_network = false
 show_preview = false
 show_recent = false
 thumbnail_max_file_mib = 1024

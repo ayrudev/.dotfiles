@@ -1,0 +1,53 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  // Colors are the terminal's own, so they follow the wallpaper
+  "logo": {
+    "source": "nixos",
+    "color": { "1": "blue", "2": "cyan" },
+    "padding": { "top": 1, "left": 2, "right": 5 }
+  },
+
+  "display": {
+    "separator": "  ",
+    "key": { "type": "both-1", "width": 14 }, // icon and name, values start at column 14
+    "disableLinewrap": true, // in a narrow window, cut lines instead of breaking the logo
+    "bar": {
+      "width": 12,
+      "char": { "elapsed": "━", "total": "─" },
+      "border": { "left": "", "right": "" },
+      "color": { "elapsed": "magenta", "total": "bright_black" }
+    },
+    "percent": { "type": ["num", "bar"], "color": { "green": "default", "yellow": "default", "red": "red" } }
+  },
+
+  "modules": [
+    "break",
+    "break",
+    { "type": "title", "color": { "user": "blue", "at": "white", "host": "cyan" } },
+    "break",
+
+    // System
+    { "type": "os", "key": "system", "keyColor": "blue", "format": "{name} {version-id}" },
+    { "type": "kernel", "key": "kernel", "keyColor": "blue", "format": "{release}" },
+    { "type": "packages", "key": "packages", "keyColor": "blue", "format": "{all}" },
+    { "type": "uptime", "key": "uptime", "keyColor": "blue" },
+    "break",
+
+    // Desktop
+    { "type": "wm", "key": "desktop", "keyColor": "cyan", "format": "{pretty-name}" },
+    { "type": "terminal", "key": "terminal", "keyColor": "cyan", "format": "{pretty-name}" },
+    { "type": "shell", "key": "shell", "keyColor": "cyan", "format": "{pretty-name}" },
+    "break",
+
+    // Hardware
+    { "type": "cpu", "key": "cpu", "keyColor": "magenta", "format": "{name}" },
+    { "type": "gpu", "key": "gpu", "keyColor": "magenta", "format": "{name}" },
+    { "type": "memory", "key": "memory", "keyColor": "magenta", "format": "{percentage-bar}  {percentage}" },
+    { "type": "disk", "key": "disk", "keyColor": "magenta", "folders": "/", "format": "{size-percentage-bar}  {size-percentage}" },
+    { "type": "battery", "key": "battery", "keyColor": "magenta", "format": "{capacity-bar}  {capacity}" },
+    "break",
+
+    { "type": "colors", "symbol": "circle" }
+  ]
+}

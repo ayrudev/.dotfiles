@@ -1,6 +1,6 @@
 require("modules/animations")
 require("modules/binds")
-require("modules/dwindle")
+require("modules/layouts")
 require("modules/env")
 require("modules/exec")
 require("modules/gestures")

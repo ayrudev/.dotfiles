@@ -6,5 +6,5 @@ hl.curve("springy", { type = "spring", mass = 1, stiffness = 2, dampening = 0.6 
 
 hl.animation({ leaf = "windows", enabled = true, speed = 1, bezier = "easeOutExpo", style = "gnomed" })
 hl.animation({ leaf = "layers", enabled = true, speed = 2, bezier = "easeOutExpo", style = "fade" })
-hl.animation({ leaf = "workspaces", enabled = true, speed = 2, bezier = "easeOutExpo", style = "slide" })
-hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 2, bezier = "easeOutExpo", style = "fade" })
+hl.animation({ leaf = "workspaces", enabled = true, speed = 2, bezier = "easeOutExpo", style = "slidevert" })
+hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 2, bezier = "easeOutExpo", style = "slidefade " })

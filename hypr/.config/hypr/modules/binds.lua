@@ -50,8 +50,27 @@ hl.bind(mainMod .. " + SHIFT + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + F", hl.dsp.window.float())
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen())
 
-hl.bind(mainMod .. " + CTRL + D", hl.dsp.layout("rotatesplit"))
-hl.bind(mainMod .. " + SHIFT + D", hl.dsp.layout("swapsplit"))
+-- hl.bind(mainMod .. " + CTRL + D", hl.dsp.layout("rotatesplit"))
+-- hl.bind(mainMod .. " + SHIFT + D", hl.dsp.layout("swapsplit"))
+
+-- scrolling layout
+hl.bind(mainMod .. " + SHIFT + left", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + SHIFT + right", hl.dsp.layout("swapcol r"))
+
+hl.bind(mainMod .. " + CTRL + left", hl.dsp.layout("move -col"))
+hl.bind(mainMod .. " + CTRL + right", hl.dsp.layout("move +col"))
+
+hl.bind(mainMod .. " + equal", hl.dsp.layout("colresize +conf"))
+hl.bind(mainMod .. " + minus", hl.dsp.layout("colresize -conf"))
+
+hl.bind(mainMod .. " + comma", hl.dsp.layout("consume_or_expel prev"))
+hl.bind(mainMod .. " + period", hl.dsp.layout("consume_or_expel next"))
+
+hl.bind(mainMod .. " + C", hl.dsp.layout("center"))
+hl.bind(mainMod .. " + CTRL + F", hl.dsp.layout("fit visible"))
+
+hl.bind(mainMod .. " + SHIFT + mouse_down", hl.dsp.layout("move +200"))
+hl.bind(mainMod .. " + SHIFT + mouse_up", hl.dsp.layout("move -200"))
 
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
